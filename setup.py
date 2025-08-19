@@ -10,6 +10,7 @@ setup(
     install_requires=[
         "Click",
         "matplotlib",
+        "scipy",
     ],
     extras_require={
         "dev": ["pytest", "pytest-cov", "wheel"],
