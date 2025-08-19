@@ -1,6 +1,6 @@
 import pytest
 from click.testing import CliRunner
-from module.__main__ import cli
+from Betsy.__main__ import cli
 
 
 @pytest.fixture

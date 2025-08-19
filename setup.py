@@ -1,13 +1,16 @@
 from setuptools import setup
 
 setup(
-    name="Module",
+    name="Betsy",
     version="0.1",
-    description="A sample Python package",
+    description="Control code for a hexapod robot, including IK solving and servo control.",
     author="coding-beagle",
     author_email="nicholasp.teague@gmail.com",
-    packages=["Module"],
-    install_requires=["Click"],
+    packages=["Betsy"],
+    install_requires=[
+        "Click",
+        "matplotlib",
+    ],
     extras_require={
         "dev": ["pytest", "pytest-cov", "wheel"],
         "test": ["pytest", "pytest-cov"],
